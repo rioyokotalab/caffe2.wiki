@@ -1,4 +1,4 @@
-At first, you should install pyenc
+At first, you should install pyenv
 http://keisanbutsuriya.hateblo.jp/entry/2015/03/21/183323
 
 Boost
