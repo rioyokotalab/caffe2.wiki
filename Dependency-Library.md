@@ -19,7 +19,6 @@ wget https://github.com/gflags/gflags/archive/v2.2.0.tar.gz -O gflags_2.2.0.tar.
   cd build
   cmake -DCMAKE_INSTALL_PREFIX=$LOCAL_DIR/gflags-2.2.0 \
     -DBUILD_SHARED_LIBS=ON -DBUILD_STATIC_LIBS=ON ..
-  cd ..
   make -j $J
   make install
 ```
