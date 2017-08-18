@@ -91,6 +91,19 @@ Glog
   make install
 ```
 
+HDF5
+
+```
+  wget https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.10/hdf5-1.10.0-patch1/src/hdf5-1.10.0-patch1.tar.bz2
+  tar xvjf hdf5-1.10.0-patch1.tar.bz2
+  cd hdf5-1.10.0-patch1
+  ./configure --prefix=$LOCAL_DIR/hdf5-1.10.0-patch1 \
+              --enable-fortran \
+              --enable-cxx
+  make -j $J
+  make install
+```
+
 Succeeded
 
 Protobuf & ATLAS
