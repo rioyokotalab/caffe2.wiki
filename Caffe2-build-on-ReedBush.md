@@ -1,4 +1,4 @@
-```
+```bash
 pip install numpy
 pip install future
 pip install protobuf
@@ -20,7 +20,7 @@ CMAKE_PREFIX_PATH=/lustre/gi75/i75012/env/local/opencv-2.4.13:/lustre/gi75/i7501
 
 after CMAKE
 
-```
+```bash
 -- Found CUDNN: /lustre/gi75/i75012/env/local/cudnn7/cuda/include  
 -- Found cuDNN: v7.0.1  (include: /lustre/gi75/i75012/env/local/cudnn7/cuda/include, library: /lustre/gi75/i75012/env/local/cudnn7/cuda/lib/libcudnn.so)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -67,6 +67,13 @@ after CMAKE
 
 then 
 
-```
+```bash
 make -j 128 install
+```
+
+try it
+
+```bash
+python -c 'from caffe2.python import core' 2>/dev/null && echo "Success" || echo "Failure"
+python -m caffe2.python.operator_test.relu_op_test
 ```
